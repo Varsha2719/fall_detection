@@ -2,8 +2,9 @@
 
 A machine learning project that detects falls from accelerometer data and sends an emergency alert.
 
-## 🔗 Live Demo
-**[Click here to open the demo](https://falldetection-fzvv4ars8shcwcfsb9sohs.streamlit.app/)**
+## 🔗 Links
+- **Live Demo:** [Open the app](https://falldetection-fzvv4ars8shcwcfsb9sohs.streamlit.app/)
+- **GitHub Repo:** [Varsha2719/fall_detection](https://github.com/Varsha2719/fall_detection)
 
 ## How it works
 1. Accelerometer readings (x, y, z) are split into windows of 100 samples
